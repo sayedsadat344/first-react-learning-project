@@ -1,0 +1,191 @@
+/* Layout */
+
+.layout{
+  margin: 0 auto;
+  max-width: 600px;
+  padding-top: 70px;
+}
+
+.header{
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 55px;
+  background: #F55A5A;
+}
+
+
+.header-text{
+  /* my travel journal. */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 55px;
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 500;
+  font-size: 14.4608px;
+  line-height: 18px;
+  letter-spacing: -0.075em;
+  color: #FFFFFF;
+}
+
+.travel-card{
+  /* Opera House Group */
+  width: 100%;
+  min-height: 168px;
+  display: flex;
+  background-color: rgb(251, 252, 252);
+  border: 1px solid #918E9B;
+  padding: 20px;
+  border-radius: 4px;
+  margin: 12px 0;
+}
+
+
+.travel-card-image{
+  /* Rectangle 84 */
+  width: 126px;
+  height: 168px;
+  border-radius: 5px;
+  overflow: hidden;
+  flex-shrink: 0;
+}
+
+/* Ensure image fits inside the specified area */
+.travel-card-image img{
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.logo{
+  width: 12px;
+  height: 12px;
+  margin-right: 6px;
+  vertical-align: middle;
+}
+
+.travel-card-inside-section{
+  /* Group 123 */
+
+width: 326px;
+height: 170px;
+
+
+margin-left: 30px;
+
+
+}
+
+
+
+
+.travel-card-inside-section p{
+/* The Sydney Opera House is a multi-venue performing arts centre in Sydney. Located on the banks of the Sydney Harbour, it is often regarded as one of the 20th century's most famous and distinctive buildings. */
+
+width: 326px;
+height: 60px;
+left: 184px;
+
+
+font-family: 'Inter';
+font-style: normal;
+font-weight: 400;
+font-size: 10.24px;
+line-height: 150%;
+/* or 15px */
+
+color: #2B283A;
+}
+
+
+.travel-card-inside-section span{
+/* AUSTRALIA */
+
+width: 72px;
+height: 10px;
+left: 195px;
+
+
+font-family: 'Inter';
+font-style: normal;
+font-weight: 400;
+font-size: 10.24px;
+line-height: 12px;
+letter-spacing: 0.17em;
+
+color: #2B283A;
+
+
+  }
+  
+
+
+
+  .travel-card-inside-section .map{
+/* View on Google Maps */
+
+
+width: 106px;
+height: 13px;
+left: 279px;
+
+
+font-family: 'Inter';
+font-style: normal;
+font-weight: 400;
+font-size: 10.24px;
+line-height: 12px;
+/* identical to box height */
+text-decoration-line: underline;
+
+color: #918E9B;
+
+
+  }
+  
+
+  .travel-card-inside-section h2{
+/* Sydney Opera House */
+
+width: 326px;
+height: 33px;
+margin: 20px 0px 0px 0px;
+/* left: 184px; */
+
+
+font-family: 'Inter';
+font-style: normal;
+font-weight: 700;
+font-size: 25px;
+line-height: 10px;
+
+color: #2B283A;
+
+
+  }
+  
+
+  .travel-card-inside-section .date{
+/* 27 May, 2023 - 8 Jun, 2023 */
+
+
+width: 319px;
+height: 4px;
+
+
+
+font-family: 'Inter';
+font-style: normal;
+font-weight: 700;
+font-size: 10.24px;
+line-height: 12px;
+
+color: #2B283A;
+
+
+  }
+  
